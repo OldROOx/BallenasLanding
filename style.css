@@ -1,0 +1,121 @@
+/* --- Reset Básico y Estilos Globales --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f4f8fa;
+    color: #000ebc;
+    line-height: 1.6;
+
+    /* --- CAMBIO PARA LA ANIMACIÓN --- */
+    opacity: 0; /* Oculto por defecto */
+    transition: opacity 1s ease-in-out; /* Duración y tipo de animación */
+}
+
+/* --- Encabezado --- */
+header.hero {
+    /* Puedes cambiar esta imagen por la que quieras */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://loremflickr.com/1600/600/whale,ocean');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 6rem 2rem;
+    text-align: center;
+    border-bottom: 5px solid #0056b3;
+}
+
+header.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 0.5rem;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+header.hero p {
+    font-size: 1.25rem;
+    font-weight: 300;
+}
+
+/* --- Contenedor Principal --- */
+.container {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+/* --- Estilo de Sección General --- */
+.content-section {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.content-section h2 {
+    font-size: 2.25rem;
+    color: #0056b3;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid #e0e0e0;
+    padding-bottom: 0.5rem;
+}
+
+.content-section p {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+
+/* --- Sección Específica: Galería --- */
+#gallery .gallery-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.whale-card {
+    background-color: #fdfdfd;
+    border: 1px solid #e9e9e9;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.whale-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgb(20, 62, 251);
+}
+
+.whale-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.whale-card .card-content {
+    padding: 1.25rem;
+}
+
+.whale-card h3 {
+    font-size: 1.5rem;
+    color: #004a99;
+    margin-bottom: 0.5rem;
+}
+
+.whale-card p {
+    font-size: 0.95rem;
+    color: #0028df;
+}
+
+/* --- Pie de Página --- */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #0013c6;
+    color: white;
+    margin-top: 2rem;
+}
